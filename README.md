@@ -5,10 +5,13 @@
 </p>
 <p align="center">
 <div align="center">
+  <img src="https://img.shields.io/badge/-NodeJS-f6da1c?style=flat&logo=nodejs&logoColor=white">
+  <img src="https://img.shields.io/badge/-NestJS-f6da1c?style=flat&logo=nodejs&logoColor=white">
   <img src="https://img.shields.io/badge/-JavaScript-f6da1c?style=flat&logo=javascript&logoColor=white">
   <img src="https://img.shields.io/badge/-TypeScript-2b6dbf?style=flat&logo=typescript&logoColor=white">
   <img src="https://img.shields.io/badge/-Vue-46b882?style=flat&logo=vue.js&logoColor=white">
   <img src="https://img.shields.io/badge/-React-00b4ce?style=flat&logo=react&logoColor=white">
+  <img src="https://img.shields.io/badge/-Python-00b4ce?style=flat&logo=react&logoColor=white">
   <img src="https://img.shields.io/badge/-less-bf608e?style=flat&logo=less&logoColor=white">
 </div>
 <p></p>
@@ -42,9 +45,8 @@
 * [base-chrome-plugin](https://github.com/maicFir/base-chrome-plugin/tree/main)
 
 # 个人独立开发应用
-* [好看影视](https://tv.wmcweb.cn/)
-* [web技术学学苑-uni-app版](http://h5learn.wmcweb.cn/h5#/)
-* web技术学苑-uni-小程序
+* [spatial-ai](https://spatial-ai.iruns.xyz/)
+* [聪明钱](https://smartmoney.yjtech.xyz/)
 
 ![](https://files.mdnice.com/user/24614/3d40006a-5f01-4c84-beb3-ff76bf67f377.jpg)
 
