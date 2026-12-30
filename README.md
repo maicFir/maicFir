@@ -31,7 +31,7 @@
 
 # 个人介绍:
 
-* 公众号`Web技术学苑`博主
+* 公众号`AI技术学苑`博主
 * 大学写过小说，业余小说家，专业切图多年，国漫爱好者
 * 立志成为一名优秀的工程师
 * wx:[maicFir]()
@@ -45,8 +45,11 @@
 * [base-chrome-plugin](https://github.com/maicFir/base-chrome-plugin/tree/main)
 
 # 个人独立开发应用
+* [墨页](https://mdoc.wmcweb.cn/)
+* [工具站](https://wmcweb.cn/)
 * [spatial-ai](https://spatial-ai.iruns.xyz/)
 * [聪明钱](https://smartmoney.yjtech.xyz/)
+
 
 ![](https://files.mdnice.com/user/24614/3d40006a-5f01-4c84-beb3-ff76bf67f377.jpg)
 
